@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafid Ponsel - Solusi Gadget Terpercaya</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+        .hero-pattern {
+            background-color: #ffffff;
+            background-image: radial-gradient(#3b82f6 0.5px, transparent 0.5px), radial-gradient(#3b82f6 0.5px, #ffffff 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+            opacity: 0.1;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 bg-brand-600 rounded-xl flex items-center justify-center text-white text-xl font-bold shadow-lg">
+                        H
+                    </div>
+                    <span class="font-bold text-2xl tracking-tight text-slate-900">Hafid<span class="text-brand-600">Ponsel</span></span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-brand-600 font-medium transition">Beranda</a>
+                    <a href="#products" class="text-slate-600 hover:text-brand-600 font-medium transition">Produk Terbaru</a>
+                    <a href="#services" class="text-slate-600 hover:text-brand-600 font-medium transition">Layanan</a>
+                    <a href="#contact" class="px-6 py-2.5 bg-brand-600 text-white font-medium rounded-full shadow-md hover:bg-brand-700 hover:shadow-lg transition transform hover:-translate-y-0.5">
+                        Hubungi Kami
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-brand-600 focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#home" class="block px-3 py-3 text-slate-600 hover:bg-brand-50 hover:text-brand-600 rounded-lg font-medium">Beranda</a>
+                <a href="#products" class="block px-3 py-3 text-slate-600 hover:bg-brand-50 hover:text-brand-600 rounded-lg font-medium">Produk Terbaru</a>
+                <a href="#services" class="block px-3 py-3 text-slate-600 hover:bg-brand-50 hover:text-brand-600 rounded-lg font-medium">Layanan</a>
+                <a href="#contact" class="block px-3 py-3 text-brand-600 font-bold">Hubungi Kami</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute inset-0 hero-pattern z-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <span class="inline-block px-4 py-1.5 bg-brand-100 text-brand-700 font-semibold rounded-full text-sm mb-6 shadow-sm">
+                        📱 Pusat Gadget Terlengkap
+                    </span>
+                    <h1 class="text-4xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6">
+                        Upgrade Gaya Hidup Digitalmu di <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-600">Hafid Ponsel</span>
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Temukan smartphone terbaru, aksesoris berkualitas, dan layanan servis profesional dengan harga terbaik di kota ini.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#products" class="px-8 py-4 bg-brand-600 text-white font-semibold rounded-xl shadow-lg hover:bg-brand-700 hover:shadow-brand-500/30 transition transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-bag"></i> Belanja Sekarang
+                        </a>
+                        <a href="https://wa.me/6282391589000" target="_blank" class="px-8 py-4 bg-white text-slate-700 border border-slate-200 font-semibold rounded-xl shadow-sm hover:bg-slate-50 hover:text-brand-600 transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+                        </a>
+                    </div>
+                    
+                    <div class="mt-12 flex items-center justify-center lg:justify-start gap-8 text-slate-500 text-sm font-medium">
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-green-500"></i> Original 100%
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-green-500"></i> Garansi Resmi
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-green-500"></i> Harga Bersaing
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-brand-500 to-purple-500 rounded-2xl blur-2xl opacity-30 animate-pulse"></div>
+                    <img src="https://images.unsplash.com/photo-1556656793-02715d8dd6f8?auto=format&fit=crop&w=1000&q=80" alt="Smartphone Showcase" class="relative rounded-2xl shadow-2xl border-4 border-white transform rotate-2 hover:rotate-0 transition duration-500">
+                    
+                    <!-- Floating Card -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl border border-slate-100 flex items-center gap-4 animate-bounce" style="animation-duration: 3s;">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 text-xl">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 font-medium">Promo Spesial</p>
+                            <p class="font-bold text-slate-900">Diskon s/d 20%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-600 font-bold tracking-wide uppercase text-sm mb-2">Layanan Kami</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-slate-900">Apa yang Bisa Kami Bantu?</h3>
+                <div class="w-20 h-1.5 bg-brand-600 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition duration-300 group">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition duration-300">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Jual Beli HP</h4>
+                    <p class="text-slate-600 leading-relaxed">
+                        Tersedia berbagai merk HP baru dan bekas berkualitas dengan harga terbaik. Terima tukar tambah dengan taksiran tinggi.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition duration-300 group">
+                    <div class="w-14 h-14 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition duration-300">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Servis Handphone</h4>
+                    <p class="text-slate-600 leading-relaxed">
+                        Layar pecah? Baterai bocor? Mati total? Teknisi kami siap memperbaiki gadget Anda dengan sparepart berkualitas.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition duration-300 group">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition duration-300">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Aksesoris Lengkap</h4>
+                    <p class="text-slate-600 leading-relaxed">
+                        Lengkapi gadgetmu dengan casing, charger, headset, dan powerbank original yang awet dan stylish.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Produk Pilihan</h2>
+                    <p class="text-slate-600 max-w-xl">Dapatkan smartphone impianmu hari ini. Stok terbatas!</p>
+                </div>
+                <a href="#" class="text-brand-600 font-semibold hover:text-brand-800 flex items-center gap-2 group">
+                    Lihat Semua <i class="fas fa-arrow-right group-hover:translate-x-1 transition"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden group">
+                    <div class="relative h-64 overflow-hidden bg-gray-100">
+                        <span class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full z-10">HOT</span>
+                        <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=800&q=80" alt="iPhone 15 Pro" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs text-slate-500 mb-2">Apple</div>
+                        <h3 class="font-bold text-slate-900 text-lg mb-2">iPhone 15 Pro</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-brand-600 font-bold text-lg">Rp 19.xxx.xxx</span>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-brand-600 hover:text-white transition">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden group">
+                    <div class="relative h-64 overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1706606991536-e35392205562?auto=format&fit=crop&w=800&q=80" alt="Samsung Galaxy S24 Ultra" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs text-slate-500 mb-2">Samsung</div>
+                        <h3 class="font-bold text-slate-900 text-lg mb-2">Samsung S24 Ultra</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-brand-600 font-bold text-lg">Rp 21.xxx.xxx</span>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-brand-600 hover:text-white transition">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden group">
+                    <div class="relative h-64 overflow-hidden bg-gray-100">
+                        <span class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full z-10">BEST SELLER</span>
+                        <img src="https://images.unsplash.com/photo-1511707171634-61d9942a08d5?auto=format&fit=crop&w=800&q=80" alt="Xiaomi Redmi Note 13" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs text-slate-500 mb-2">Xiaomi</div>
+                        <h3 class="font-bold text-slate-900 text-lg mb-2">Redmi Note 13</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-brand-600 font-bold text-lg">Rp 2.xxx.xxx</span>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-brand-600 hover:text-white transition">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden group">
+                    <div class="relative h-64 overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80" alt="Paket Charger 20W" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs text-slate-500 mb-2">Aksesoris</div>
+                        <h3 class="font-bold text-slate-900 text-lg mb-2">Paket Charger 20W</h3>
+                        <div class="flex items-center justify-between">
+                            <span class="text-brand-600 font-bold text-lg">Rp 1xx.xxx</span>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-brand-600 hover:text-white transition">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-900 rounded-3xl p-8 md:p-16 relative overflow-hidden text-center md:text-left">
+                <!-- Decorative Circles -->
+                <div class="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 rounded-full bg-brand-800 opacity-50 blur-3xl"></div>
+                <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-60 h-60 rounded-full bg-brand-600 opacity-50 blur-3xl"></div>
+
+                <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-10">
+                    <div class="max-w-2xl">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Butuh HP Baru atau Mau Servis?</h2>
+                        <p class="text-blue-100 text-lg mb-8">
+                            Jangan ragu untuk berkonsultasi dengan kami. Hafid Ponsel siap memberikan solusi terbaik untuk kebutuhan gadget Anda.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                            <a href="https://wa.me/6282391589000" target="_blank" class="px-8 py-4 bg-green-500 text-white font-bold rounded-xl shadow-lg hover:bg-green-600 transition flex items-center justify-center gap-3">
+                                <i class="fab fa-whatsapp text-2xl"></i> Chat WhatsApp
+                            </a>
+                            <a href="tel:+6282391589000" class="px-8 py-4 bg-white/10 backdrop-blur-sm border border-white/20 text-white font-bold rounded-xl hover:bg-white/20 transition flex items-center justify-center gap-3">
+                                <i class="fas fa-phone-alt"></i> Telepon Sekarang
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Map / Location Placeholder -->
+                    <div class="w-full md:w-1/3 bg-white p-4 rounded-2xl shadow-xl transform rotate-3 hover:rotate-0 transition duration-300">
+                        <div class="bg-slate-100 w-full h-48 rounded-xl flex items-center justify-center flex-col text-slate-400 gap-2">
+                            <i class="fas fa-map-marked-alt text-4xl"></i>
+                            <span class="text-sm font-medium">Lokasi Toko</span>
+                        </div>
+                        <div class="mt-4">
+                            <h4 class="font-bold text-slate-900">Kunjungi Toko Kami</h4>
+                            <p class="text-sm text-slate-500 mt-1">Jl. R Suparapto, Indragiri Hulu, Rengat</p>
+                            <p class="text-sm text-brand-600 mt-2 font-medium">Buka: 08.00 - 21.00 WIB</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-2 mb-4 text-white">
+                        <div class="w-8 h-8 bg-brand-600 rounded-lg flex items-center justify-center font-bold">H</div>
+                        <span class="font-bold text-xl">Hafid<span class="text-brand-500">Ponsel</span></span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed max-w-xs">
+                        Destinasi terpercaya untuk jual beli handphone, aksesoris, dan layanan servis profesional dengan jaminan kualitas dan harga terbaik.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4">Menu Cepat</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-brand-500 transition">Beranda</a></li>
+                        <li><a href="#products" class="hover:text-brand-500 transition">Produk</a></li>
+                        <li><a href="#services" class="hover:text-brand-500 transition">Layanan</a></li>
+                        <li><a href="#contact" class="hover:text-brand-500 transition">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">Hubungi Kami</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-map-marker-alt text-brand-600"></i>
+                            <span>Jl. R Suparapto, Indragiri Hulu, Rengat</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-brand-600"></i>
+                            <span>+62 823-9158-9000</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-brand-600"></i>
+                            <span>info@hafidponsel.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm">&copy; 2024 Hafid Ponsel. All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script untuk Mobile Menu -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 0) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
